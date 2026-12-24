@@ -19,7 +19,7 @@ Most people with data questions cannot write SQL, and a wrong query that runs is
 
 ## Data
 
-Spider and BIRD: many databases with held-out schemas for testing.
+Spider and BIRD: many databases with held-out schemas for testing. Databases about alcohol, gambling or lending are excluded.
 
 - <https://yale-lily.github.io/spider>
 - <https://bird-bench.github.io/>
